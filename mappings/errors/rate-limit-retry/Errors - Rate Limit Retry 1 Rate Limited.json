@@ -1,0 +1,31 @@
+{
+  "scenarioName": "errors-rate-limit-retry",
+  "request": {
+    "urlPathTemplate": "/2.0/sheets/{sheetId}/version",
+    "method": "GET",
+    "headers": {
+      "Authorization": {
+        "matches": "Bearer .*"
+      },
+      "x-test-name": {
+        "equalTo": "/errors/rate-limit-retry"
+      },
+      "x-request-id": {
+        "matches": ".*"
+      }
+    }
+  },
+  "response": {
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "statusMessage": "Too Many Requests",
+    "status": 429,
+    "jsonBody": {
+      "errorCode": 4003,
+      "message": "Rate limit exceeded."
+    }
+  },
+  "requiredScenarioState": "Started",
+  "newScenarioState": "Rate limit cleared"
+}
