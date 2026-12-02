@@ -1,0 +1,34 @@
+{
+  "request": {
+    "urlPathTemplate": "/2.0/sheets/{sheetId}/comments/{commentId}/attachments",
+    "method": "POST",
+    "headers": {
+      "Authorization": {
+        "matches": "Bearer .*"
+      },
+      "x-test-name": {
+        "equalTo": "/attachments/attach-file-to-comment/required-response-body-properties"
+      },
+      "x-request-id": {
+        "matches": ".*"
+      },
+      "Content-Disposition": {
+        "matches": "attachment; filename=\".*\""
+      }
+    }
+  },
+  "response": {
+    "statusMessage": "OK",
+    "status": 200,
+    "jsonBody": {
+      "message": "SUCCESS",
+      "resultCode": 0,
+      "result": {
+        "id": 4583173393803140
+      }
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}
