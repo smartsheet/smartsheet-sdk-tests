@@ -1,0 +1,49 @@
+{
+  "request": {
+    "urlPathTemplate": "/2.0/sheets/{sheetId}/comments/{commentId}/attachments",
+    "method": "POST",
+    "headers": {
+      "Authorization": {
+        "matches": "Bearer .*"
+      },
+      "x-test-name": {
+        "equalTo": "/attachments/attach-file-to-comment/all-response-body-properties"
+      },
+      "x-request-id": {
+        "matches": ".*"
+      },
+      "Content-Disposition": {
+        "matches": "attachment;.*filename.*"
+      }
+    }
+  },
+  "response": {
+    "statusMessage": "OK",
+    "status": 200,
+    "jsonBody": {
+      "message": "SUCCESS",
+      "resultCode": 0,
+      "version": 12,
+      "result": {
+        "id": 4583173393803140,
+        "parentId": 7890123456789012,
+        "parentType": "COMMENT",
+        "attachmentType": "FILE",
+        "attachmentSubType": "DOCUMENT",
+        "mimeType": "text/plain",
+        "name": "notes.txt",
+        "sizeInKb": 1,
+        "url": "https://api.smartsheet.com/2.0/files/notes-download-token",
+        "urlExpiresInMillis": 120000,
+        "createdAt": "2025-01-15T10:30:00Z",
+        "createdBy": {
+          "name": "Jane Doe",
+          "email": "jane.doe@example.com"
+        }
+      }
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}
