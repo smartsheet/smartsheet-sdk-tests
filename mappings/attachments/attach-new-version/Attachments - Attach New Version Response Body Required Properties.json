@@ -13,7 +13,7 @@
         "matches": ".*"
       },
       "Content-Disposition": {
-        "matches": "attachment; filename=\".*\""
+        "matches": "attachment;.*filename.*"
       }
     }
   },

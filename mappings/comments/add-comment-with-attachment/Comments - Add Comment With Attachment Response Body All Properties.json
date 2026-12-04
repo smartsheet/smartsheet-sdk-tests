@@ -13,7 +13,7 @@
         "matches": ".*"
       },
       "Content-Type": {
-        "matches": "multipart/form-data; boundary=.*"
+        "matches": "multipart/form-data;.*"
       }
     }
   },
